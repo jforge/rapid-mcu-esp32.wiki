@@ -10,6 +10,10 @@ The sample targets a Wemos Lolin ESP32board with OLED display
 
 * [OLED Driver SSD1306](https://github.com/ThingPulse/esp8266-oled-ssd1306)
 
+### Solving issues with drivers, issues
+
+* [USB-UART CP120x VCP Driver - Use the right cable](https://github.com/nodemcu/nodemcu-devkit-v1.0/issues/2)
+* [USB-UART CP120x VCP Driver - Issues with MacOS](http://silabs-prod.adobecqms.net/content/usergenerated/asi/cloud/content/siliconlabs/en/community/groups/interface/forum/jcr:content/content/primary/qna/cp120x_vcp_driverno-G1Bu.social.15.15.html)
 
 ## IDEs
 
@@ -22,5 +26,11 @@ The sample targets a Wemos Lolin ESP32board with OLED display
 
 There are many simple tutorials to start with an ESP32, partly referencing issues with MacOS, drivers etcs.
 
+* [Elektor - ESP32 with OLED](https://www.elektormagazine.de/news/auf-einem-board-esp32-oled)
 * [Installing ESP32 Board in Arduino IDE (Windows)](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 * [Learn ESP32 with Arduino IDE](https://randomnerdtutorials.com/learn-esp32-with-arduino-ide/)
+
+## Projects
+
+* [Elektor - My way to IoT](https://www.elektormagazine.de/tags/mein-weg-ins-iot)
+* [ESP32 sensor data on OpenSenseMap](https://www.elektormagazine.de/news/esp32-sensordaten-anzeigen-auf-opensensemap)
