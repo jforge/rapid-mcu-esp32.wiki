@@ -24,10 +24,11 @@ The sample targets a Wemos Lolin ESP32board with OLED display
 
 ## Resources
 
-There are many simple tutorials to start with an ESP32, partly referencing issues with MacOS, drivers etcs.
+There are many simple tutorials to start with an ESP32, partly referencing issues with MacOS, drivers etc.
 
 * [Elektor - ESP32 with OLED](https://www.elektormagazine.de/news/auf-einem-board-esp32-oled)
 * [Wemos Lolin Board](https://github.com/FablabTorino/AUG-Torino/wiki/Wemos-Lolin-board-(ESP32-with-128x64-SSD1306-I2C-OLED-display))
+* [Platform IOI ESP32 Wemos Lolin ](https://docs.platformio.org/en/latest/boards/espressif32/lolin_d32.html)
 * [Installing ESP32 Board in Arduino IDE (Windows)](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 * [Learn ESP32 with Arduino IDE](https://randomnerdtutorials.com/learn-esp32-with-arduino-ide/)
 
