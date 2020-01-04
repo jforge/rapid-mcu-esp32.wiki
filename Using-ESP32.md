@@ -19,8 +19,15 @@ The sample targets a Wemos Lolin ESP32board with OLED display
 
 ### Arduino IDE
 
+* [Arduino Downloads](https://www.arduino.cc/en/main/software)
+
 ### Platform IO
 
+* [Platform IO Downloads](https://platformio.org/platformio-ide)
+* This cross platform eco system for embedded development comes with [several IDE integrations](https://platformio.org/install/integration), we focus on 
+  * [Visual Studio Code](https://code.visualstudio.com/)
+  * [Jetbrains CLion](https://www.jetbrains.com/clion)
+  * [AWS Cloud 9](https://aws.amazon.com/de/cloud9)
 
 ## Resources
 
@@ -30,7 +37,7 @@ There are many simple tutorials to start with an ESP32, partly referencing issue
 * Wemos Lolin Board
   * [Fablab Torino about Wemos Lolin Board](https://github.com/FablabTorino/AUG-Torino/wiki/Wemos-Lolin-board-(ESP32-with-128x64-SSD1306-I2C-OLED-display))
   * [Getting started with Wemos Lolin OLED](https://www.hackster.io/johnnyfrx/esp32-with-integrated-oled-wemos-lolin-getting-started-07ac5d)
-* [Platform IOI ESP32 Wemos Lolin ](https://docs.platformio.org/en/latest/boards/espressif32/lolin_d32.html)
+  * [Platform IO ESP32 Wemos Lolin ](https://docs.platformio.org/en/latest/boards/espressif32/lolin_d32.html)
 * [Installing ESP32 Board in Arduino IDE (Windows)](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 * [Learn ESP32 with Arduino IDE](https://randomnerdtutorials.com/learn-esp32-with-arduino-ide/)
 
