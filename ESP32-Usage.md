@@ -40,6 +40,7 @@ There are many simple tutorials to start with an ESP32, partly referencing issue
   * [Platform IO ESP32 Wemos Lolin ](https://docs.platformio.org/en/latest/boards/espressif32/lolin_d32.html)
 * [Installing ESP32 Board in Arduino IDE (Windows)](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
 * [Learn ESP32 with Arduino IDE](https://randomnerdtutorials.com/learn-esp32-with-arduino-ide/)
+* [NodeMcu vs Esp32 vs esp8266](https://forum.arduino.cc/index.php?topic=616324.0)
 
 ## Projects
 
